@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info Classes | Best Coaching for Mathematics, Physics & Chemistry</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Poppins"', 'sans-serif'],
+                    },
+                    colors: {
+                        brandDark: '#0A0F24',    
+                        brandCard: '#151F38',    
+                        brandOrange: '#FF6B00',  
+                        brandOrangeLight: '#FF8C33',
+                        lightBg: '#F4F7FC',      
+                        cyanHighlight: '#06B6D4',
+                    },
+                    boxShadow: {
+                        'float': '0 15px 35px -5px rgba(10, 15, 36, 0.1)',
+                        'glow': '0 10px 30px -5px rgba(255, 107, 0, 0.4)',
+                    },
+                    borderRadius: {
+                        'premium': '1.5rem',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #F4F7FC; overflow-x: hidden; }
+        .glass-nav { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        .float-anim { animation: floatY 4s ease-in-out infinite; }
+        @keyframes floatY { 0% { transform: translateY(0px); } 50% { transform: translateY(-12px); } 100% { transform: translateY(0px); } }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-brandOrange selection:text-white">
+
+    <a href="https://wa.me/919534578473" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-glow z-50 hover:scale-110 transition-all duration-300 float-anim">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header class="fixed w-full top-0 z-50 glass-nav border-b border-gray-200/50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 md:h-24">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-12 h-12 bg-brandDark rounded-xl flex items-center justify-center shadow-md transition-transform hover:rotate-12">
+                        <i class="fa-solid fa-square-root-variable text-brandOrange text-2xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-black text-brandDark leading-none tracking-tight">INFO CLASSES</h1>
+                        <p class="text-[10px] font-bold text-cyanHighlight uppercase tracking-[0.2em] mt-1">Maths, Physics & Chemistry</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-2 font-semibold text-sm text-gray-600 items-center">
+                    <a href="#courses" class="px-4 py-2 rounded-lg hover:text-brandOrange transition-colors">Courses</a>
+                    <a href="#results" class="px-4 py-2 rounded-lg hover:text-brandOrange transition-colors">Results</a>
+                    <a href="#why-us" class="px-4 py-2 rounded-lg hover:text-brandOrange transition-colors">Why Us</a>
+                    <a href="#gallery" class="px-4 py-2 rounded-lg hover:text-brandOrange transition-colors">Campus</a>
+                    <a href="tel:+919534578473" class="ml-4 bg-brandOrange text-white px-7 py-3 rounded-xl font-bold hover:bg-orange-600 transition-all duration-300 flex items-center gap-2 tracking-wide shadow-glow hover:-translate-y-1">
+                        <i class="fa-solid fa-phone"></i> 95345 78473
+                    </a>
+                </nav>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-btn" class="w-10 h-10 flex items-center justify-center bg-gray-100 text-brandDark rounded-lg focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-float absolute w-full left-0 transition-all">
+            <div class="px-4 pt-4 pb-8 space-y-2 text-center">
+                <a href="#courses" class="block px-3 py-3 text-brandDark font-bold hover:bg-lightBg rounded-lg">Courses</a>
+                <a href="#results" class="block px-3 py-3 text-brandDark font-bold hover:bg-lightBg rounded-lg">Results</a>
+                <a href="#why-us" class="block px-3 py-3 text-brandDark font-bold hover:bg-lightBg rounded-lg">Why Us</a>
+                <a href="tel:+919534578473" class="block w-full text-center mt-6 bg-brandOrange text-white px-5 py-4 rounded-xl font-black shadow-glow uppercase tracking-wider">
+                    <i class="fa-solid fa-phone-volume mr-2"></i> Call Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="bg-gradient-to-b from-brandDark to-[#0F172A] pt-32 pb-24 md:pt-40 md:pb-32 relative w-full overflow-hidden border-b-4 border-brandOrange">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="reveal inline-flex items-center gap-2 py-1.5 px-5 rounded-full bg-cyanHighlight/10 text-cyanHighlight font-bold text-xs md:text-sm uppercase tracking-widest mb-8 border border-cyanHighlight/20">
+                <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyanHighlight opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-cyanHighlight"></span></span>
+                Admissions Open 2026
+            </div>
+            
+            <h2 class="reveal delay-100 text-4xl md:text-6xl lg:text-[5rem] font-black text-white leading-[1.1] mb-6 tracking-tight max-w-5xl mx-auto">
+                Master PCM With <br><span class="text-brandOrange">Kota's Best</span> Educators
+            </h2>
+            
+            <p class="reveal delay-200 mt-6 text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-medium leading-relaxed px-2">
+                Join Info Classes by Neeraj Kumar. Expert guidance in Mathematics, Physics, and Chemistry for Board Exams & Competitive success.
+            </p>
+            
+            <div class="reveal delay-300 flex flex-col sm:flex-row justify-center gap-4 px-4 sm:px-0">
+                <a href="tel:+919534578473" class="w-full sm:w-auto bg-brandOrange text-white px-8 py-4 rounded-2xl font-bold text-lg transition-transform duration-300 shadow-glow hover:-translate-y-1 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-phone"></i> Call Now
+                </a>
+                <a href="https://wa.me/919534578473" class="w-full sm:w-auto bg-[#25D366]/10 border border-[#25D366]/30 text-white px-8 py-4 rounded-2xl font-bold text-lg transition-transform duration-300 hover:-translate-y-1 flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-[#25D366] text-2xl"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-[-3rem] md:mt-[-4rem]">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            <div class="reveal bg-white rounded-2xl shadow-float p-5 md:p-6 text-center border border-gray-100 flex flex-col items-center hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 md:w-14 md:h-14 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center text-xl md:text-2xl mb-3"><i class="fa-solid fa-chalkboard-user"></i></div>
+                <h3 class="font-extrabold text-brandDark text-sm md:text-base">Expert Faculty</h3>
+                <p class="text-[10px] md:text-xs text-gray-500 mt-1 font-medium">Neeraj Kumar & Team</p>
+            </div>
+            <div class="reveal delay-100 bg-white rounded-2xl shadow-float p-5 md:p-6 text-center border border-gray-100 flex flex-col items-center hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 md:w-14 md:h-14 bg-orange-50 text-brandOrange rounded-xl flex items-center justify-center text-xl md:text-2xl mb-3"><i class="fa-solid fa-users"></i></div>
+                <h3 class="font-extrabold text-brandDark text-sm md:text-base">Target PCM</h3>
+                <p class="text-[10px] md:text-xs text-gray-500 mt-1 font-medium">Focused Learning</p>
+            </div>
+            <div class="reveal delay-200 bg-white rounded-2xl shadow-float p-5 md:p-6 text-center border border-gray-100 flex flex-col items-center hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 md:w-14 md:h-14 bg-cyan-50 text-cyanHighlight rounded-xl flex items-center justify-center text-xl md:text-2xl mb-3"><i class="fa-solid fa-star"></i></div>
+                <h3 class="font-extrabold text-brandDark text-sm md:text-base">5.0 Rated</h3>
+                <p class="text-[10px] md:text-xs text-gray-500 mt-1 font-medium">On Google Maps</p>
+            </div>
+            <div class="reveal delay-300 bg-white rounded-2xl shadow-float p-5 md:p-6 text-center border border-gray-100 flex flex-col items-center hover:-translate-y-2 transition-transform">
+                <div class="w-12 h-12 md:w-14 md:h-14 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center text-xl md:text-2xl mb-3"><i class="fa-solid fa-file-signature"></i></div>
+                <h3 class="font-extrabold text-brandDark text-sm md:text-base">Test Series</h3>
+                <p class="text-[10px] md:text-xs text-gray-500 mt-1 font-medium">Exam Pattern Based</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="pt-16 pb-24 md:py-24 bg-lightBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal text-center max-w-3xl mx-auto mb-12 md:mb-20">
+                <span class="text-xs font-black text-brandOrange uppercase tracking-[0.2em]">Our Programs</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brandDark mt-3 mb-4 tracking-tight">Structured For Success</h2>
+                <p class="text-gray-600 font-medium text-base md:text-lg px-2">Comprehensive learning paths designed to master core concepts in Maths, Physics, and Chemistry.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="reveal bg-white rounded-premium p-8 shadow-float border border-white hover:border-brandOrange/30 hover:-translate-y-2 transition-all duration-300 flex flex-col group">
+                    <div class="w-16 h-16 bg-gray-50 text-gray-400 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-brandOrange/10 group-hover:text-brandOrange transition-colors"><i class="fa-solid fa-book-open"></i></div>
+                    <h3 class="text-2xl font-extrabold text-brandDark mb-2">Foundation</h3>
+                    <p class="text-cyanHighlight font-bold text-xs uppercase tracking-wider mb-4">Class 9th & 10th</p>
+                    <p class="text-gray-500 mb-8 leading-relaxed font-medium flex-grow">Build a strong base in Science & Maths. Perfect preparation for upcoming board exams.</p>
+                    <a href="#apply" class="block w-full text-center bg-gray-50 hover:bg-brandDark hover:text-white text-brandDark font-bold py-3.5 rounded-xl transition-colors">Enquiry Now</a>
+                </div>
+
+                <div class="reveal delay-100 bg-brandDark rounded-premium p-8 shadow-glow border border-brandCard hover:-translate-y-2 transition-all duration-300 flex flex-col relative md:scale-105 z-10">
+                    <div class="absolute top-0 right-0 bg-brandOrange text-white text-[10px] font-bold px-4 py-1.5 rounded-bl-xl uppercase tracking-widest">Most Popular</div>
+                    <div class="w-16 h-16 bg-white/10 text-brandOrange rounded-2xl flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-rocket"></i></div>
+                    <h3 class="text-2xl font-extrabold text-white mb-2">Target PCM</h3>
+                    <p class="text-brandOrangeLight font-bold text-xs uppercase tracking-wider mb-4">Class 11th & 12th</p>
+                    <p class="text-gray-400 mb-8 leading-relaxed font-medium flex-grow">Intensive classroom program. Full syllabus coverage of Physics, Chemistry & Maths with integrated test series.</p>
+                    <a href="#apply" class="block w-full text-center bg-brandOrange text-white font-bold py-3.5 rounded-xl hover:shadow-glow transition-all">Apply Now</a>
+                </div>
+
+                <div class="reveal delay-200 bg-white rounded-premium p-8 shadow-float border border-white hover:border-brandOrange/30 hover:-translate-y-2 transition-all duration-300 flex flex-col group">
+                    <div class="w-16 h-16 bg-gray-50 text-gray-400 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-brandOrange/10 group-hover:text-brandOrange transition-colors"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h3 class="text-2xl font-extrabold text-brandDark mb-2">Dropper Batch</h3>
+                    <p class="text-cyanHighlight font-bold text-xs uppercase tracking-wider mb-4">12th Pass Students</p>
+                    <p class="text-gray-500 mb-8 leading-relaxed font-medium flex-grow">Focused program to refine strategies and strengthen concepts for your target exams.</p>
+                    <a href="#apply" class="block w-full text-center bg-gray-50 hover:bg-brandDark hover:text-white text-brandDark font-bold py-3.5 rounded-xl transition-colors">Enquiry Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results" class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-black text-brandOrange uppercase tracking-[0.2em]">Wall of Fame</span>
+                <h2 class="text-3xl md:text-5xl font-black text-brandDark mt-3 mb-5 tracking-tight">Our Proud Achievers</h2>
+                <p class="text-gray-500 font-medium text-base md:text-lg">Every rank is a story of hard work, guided perfectly by our Info Classes ecosystem.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="reveal bg-lightBg rounded-3xl p-8 text-center hover:shadow-float hover:-translate-y-2 transition-all border border-gray-100">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="Student" class="w-24 h-24 mx-auto rounded-full object-cover mb-4 p-1 border-2 border-brandOrange">
+                    <p class="text-gray-500 text-xs font-bold uppercase tracking-widest">Board Topper</p>
+                    <h4 class="text-4xl font-black text-brandDark my-1">98%</h4>
+                    <p class="text-base font-bold text-brandDark mt-2">Aarav Sharma</p>
+                    <p class="text-xs font-bold text-brandOrange mt-1">Class 12th</p>
+                </div>
+                <div class="reveal delay-100 bg-lightBg rounded-3xl p-8 text-center hover:shadow-float hover:-translate-y-2 transition-all border border-gray-100">
+                    <img src="https://i.pravatar.cc/150?img=5" alt="Student" class="w-24 h-24 mx-auto rounded-full object-cover mb-4 p-1 border-2 border-brandOrange">
+                    <p class="text-gray-500 text-xs font-bold uppercase tracking-widest">Maths Score</p>
+                    <h4 class="text-4xl font-black text-brandDark my-1">100/100</h4>
+                    <p class="text-base font-bold text-brandDark mt-2">Priya Patel</p>
+                    <p class="text-xs font-bold text-brandOrange mt-1">Class 10th</p>
+                </div>
+                <div class="reveal delay-200 bg-lightBg rounded-3xl p-8 text-center hover:shadow-float hover:-translate-y-2 transition-all border border-gray-100">
+                    <img src="https://i.pravatar.cc/150?img=15" alt="Student" class="w-24 h-24 mx-auto rounded-full object-cover mb-4 p-1 border-2 border-brandOrange">
+                    <p class="text-gray-500 text-xs font-bold uppercase tracking-widest">Percentile</p>
+                    <h4 class="text-4xl font-black text-brandDark my-1">99.2</h4>
+                    <p class="text-base font-bold text-brandDark mt-2">Rohan Gupta</p>
+                    <p class="text-xs font-bold text-brandOrange mt-1">JEE Main</p>
+                </div>
+                <div class="reveal delay-300 bg-lightBg rounded-3xl p-8 text-center hover:shadow-float hover:-translate-y-2 transition-all border border-gray-100">
+                    <img src="https://i.pravatar.cc/150?img=9" alt="Student" class="w-24 h-24 mx-auto rounded-full object-cover mb-4 p-1 border-2 border-brandOrange">
+                    <p class="text-gray-500 text-xs font-bold uppercase tracking-widest">Science Score</p>
+                    <h4 class="text-4xl font-black text-brandDark my-1">99/100</h4>
+                    <p class="text-base font-bold text-brandDark mt-2">Anjali Verma</p>
+                    <p class="text-xs font-bold text-brandOrange mt-1">Class 12th</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-24 bg-lightBg border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal text-center max-w-3xl mx-auto mb-16">
+                <div class="flex items-center justify-center gap-2 mb-3">
+                    <i class="fa-solid fa-star text-[#FBBC05] text-xl md:text-2xl"></i>
+                    <i class="fa-solid fa-star text-[#FBBC05] text-xl md:text-2xl"></i>
+                    <i class="fa-solid fa-star text-[#FBBC05] text-xl md:text-2xl"></i>
+                    <i class="fa-solid fa-star text-[#FBBC05] text-xl md:text-2xl"></i>
+                    <i class="fa-solid fa-star text-[#FBBC05] text-xl md:text-2xl"></i>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-black text-brandDark tracking-tight mb-4">Trusted by Parents in Kota</h2>
+                <p class="text-gray-500 font-medium text-base md:text-lg">Proud to be a 5.0 Star Rated coaching institute on Google.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="reveal bg-white p-8 rounded-2xl shadow-float border border-gray-100 hover:-translate-y-2 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center font-bold text-xl">R</div>
+                        <div>
+                            <h4 class="font-bold text-brandDark">Rajesh Kumar</h4>
+                            <p class="text-xs text-gray-400">Local Guide</p>
+                        </div>
+                        <i class="fa-brands fa-google text-lg ml-auto text-gray-300"></i>
+                    </div>
+                    <div class="flex text-[#FBBC05] text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-600 text-sm font-medium leading-relaxed">"Best institute for Mathematics and Physics in Talwandi. Neeraj Sir's teaching style makes tough concepts very easy to understand."</p>
+                </div>
+
+                <div class="reveal delay-100 bg-white p-8 rounded-2xl shadow-float border border-gray-100 hover:-translate-y-2 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-green-100 text-green-600 rounded-full flex items-center justify-center font-bold text-xl">S</div>
+                        <div>
+                            <h4 class="font-bold text-brandDark">Sunita Sharma</h4>
+                            <p class="text-xs text-gray-400">Parent</p>
+                        </div>
+                        <i class="fa-brands fa-google text-lg ml-auto text-gray-300"></i>
+                    </div>
+                    <div class="flex text-[#FBBC05] text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-600 text-sm font-medium leading-relaxed">"The personal mentorship program is exactly what my daughter needed. The teachers focus on individual doubts. Highly recommended!"</p>
+                </div>
+
+                <div class="reveal delay-200 bg-white p-8 rounded-2xl shadow-float border border-gray-100 hover:-translate-y-2 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center font-bold text-xl">A</div>
+                        <div>
+                            <h4 class="font-bold text-brandDark">Amit Singh</h4>
+                            <p class="text-xs text-gray-400">Student</p>
+                        </div>
+                        <i class="fa-brands fa-google text-lg ml-auto text-gray-300"></i>
+                    </div>
+                    <div class="flex text-[#FBBC05] text-sm mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-600 text-sm font-medium leading-relaxed">"Chemistry was my weakest subject but after joining Info Classes, my scores improved drastically. Great environment for self-study too."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="apply" class="py-24 bg-lightBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-12 items-center bg-brandCard rounded-[2rem] p-8 md:p-12 shadow-2xl relative overflow-hidden border border-gray-800">
+                <div class="absolute -top-24 -right-24 w-96 h-96 bg-brandOrange rounded-full blur-[8rem] opacity-30 pointer-events-none"></div>
+                
+                <div class="w-full lg:w-1/2 reveal relative z-10">
+                    <span class="inline-block py-1.5 px-4 rounded-full bg-cyanHighlight/10 text-cyanHighlight font-bold text-xs uppercase tracking-widest border border-cyanHighlight/20 mb-6">Limited Seats</span>
+                    <h2 class="text-3xl md:text-5xl font-black text-white leading-tight mb-6">Book Your Free <br><span class="text-brandOrange">Counseling Session</span></h2>
+                    <p class="text-gray-400 font-medium text-lg mb-8">Fill out the details below and Neeraj Sir's team will get back to you within 24 hours.</p>
+                    <ul class="space-y-4 text-gray-300 font-medium">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-[#25D366]"></i> Free Subject Guidance</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-[#25D366]"></i> Study Material Info</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-[#25D366]"></i> Batch Timings</li>
+                    </ul>
+                </div>
+                
+                <div class="w-full lg:w-1/2 reveal delay-100 relative z-10">
+                    <form class="bg-white p-8 rounded-3xl shadow-float flex flex-col gap-5">
+                        <h3 class="text-2xl font-bold text-brandDark mb-2">Admission Enquiry</h3>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Student Name</label>
+                            <input type="text" placeholder="Enter full name" class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 transition-all font-medium text-brandDark" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">WhatsApp Number</label>
+                            <input type="tel" placeholder="+91 00000 00000" class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 transition-all font-medium text-brandDark" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Select Course</label>
+                            <select class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 focus:outline-none focus:border-brandOrange focus:ring-2 focus:ring-brandOrange/20 transition-all font-medium text-gray-600 appearance-none cursor-pointer" required>
+                                <option value="" disabled selected>Choose a target course...</option>
+                                <option value="Foundation">Foundation (Class 9-10)</option>
+                                <option value="Target">Target Batch (Class 11-12)</option>
+                                <option value="Dropper">Dropper Batch (12th Pass)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-brandOrange text-white font-bold text-lg py-4 rounded-xl mt-2 shadow-glow hover:-translate-y-1 transition-transform flex items-center justify-center gap-2">
+                            Submit Details <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gradient-to-b from-brandDark to-[#0F172A] text-gray-400 pt-24 pb-10 border-t-4 border-brandOrange relative overflow-hidden reveal">
+        <div class="absolute -top-16 -left-16 w-64 h-64 bg-brandOrange rounded-full blur-[8rem] pointer-events-none opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col items-center text-center">
+            
+            <div class="flex items-center gap-3 mb-10 transition-transform hover:rotate-12 cursor-pointer reveal delay-100">
+                <div class="w-12 h-12 bg-gradient-to-br from-brandDark to-brandCard rounded-xl flex items-center justify-center shadow-md">
+                    <i class="fa-solid fa-square-root-variable text-brandOrange text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-black text-white leading-none tracking-tight">INFO CLASSES</h1>
+                    <p class="text-[10px] font-bold text-cyanHighlight uppercase tracking-[0.2em] mt-1">By Neeraj Kumar</p>
+                </div>
+            </div>
+
+            <div class="w-full max-w-2xl reveal delay-200 mb-16 space-y-8 md:space-y-12">
+                <div class="text-center">
+                    <span class="inline-block py-1 px-4 rounded-full bg-brandOrange/10 text-brandOrange font-bold text-xs uppercase tracking-widest border border-brandOrange/20">Admission Desk</span>
+                    <h3 class="text-4xl md:text-5xl font-black text-white mt-3 mb-8 md:mb-12 tracking-tight">Reach Out to Us</h3>
+                </div>
+                
+                <div class="group flex flex-col items-center gap-4 bg-brandCard p-6 rounded-2xl border border-white/5 hover:border-brandOrange/30 transition-all cursor-pointer">
+                    <div class="w-14 h-14 bg-white/5 group-hover:bg-brandOrange group-hover:text-white text-brandOrange rounded-xl flex items-center justify-center text-2xl border border-white/10 group-hover:border-brandOrange transition-colors"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="text-center">
+                        <p class="text-white font-bold text-lg mb-1">Campus Location:</p>
+                        <p class="text-gray-300 font-medium leading-relaxed max-w-sm mx-auto">C-561, Near Power Station, Indra Vihar, Talwandi, Kota, Rajasthan 324005</p>
+                    </div>
+                </div>
+                
+                <div class="group flex flex-col items-center gap-4 bg-brandCard p-6 rounded-2xl border border-white/5 hover:border-brandOrange/30 transition-all cursor-pointer">
+                    <div class="w-14 h-14 bg-white/5 group-hover:bg-brandOrange group-hover:text-white text-brandOrange rounded-xl flex items-center justify-center text-2xl border border-white/10 group-hover:border-brandOrange transition-colors"><i class="fas fa-phone-alt"></i></div>
+                    <div class="text-center">
+                        <p class="text-white font-bold text-lg mb-1">Admission Hotline:</p>
+                        <p class="text-cyanHighlight font-semibold tracking-wide text-xl md:text-2xl mt-1">+91 95345 78473</p>
+                    </div>
+                </div>
+
+                <div class="w-full h-[350px] md:h-[450px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10 p-2 bg-brandCard relative reveal delay-300">
+                    <iframe 
+                        src="https://maps.google.com/?cid=13539582062318767975&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNl" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; border-radius: 1.25rem;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+            
+            <div class="w-full border-t border-white/5 mt-8 pt-8 pb-4 flex flex-col md:flex-row justify-between items-center text-xs md:text-sm font-medium gap-6 text-center reveal delay-400">
+                <p>© 2026 Info Classes Kota. All rights reserved.</p>
+                <div class="flex space-x-4 justify-center">
+                    <a href="http://infoclasses.online/" target="_blank" class="w-10 h-10 rounded-xl bg-brandCard flex items-center justify-center text-gray-400 hover:bg-brandOrange hover:text-white border border-white/10 transition-colors"><i class="fa-solid fa-globe"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-brandCard flex items-center justify-center text-gray-400 hover:bg-brandOrange hover:text-white border border-white/10 transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-brandCard flex items-center justify-center text-gray-400 hover:bg-brandOrange hover:text-white border border-white/10 transition-colors"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="flex items-center gap-1.5 justify-center">Crafted with <i class="fa-solid fa-heart text-brandOrange"></i> by <a href="https://apexwebstudio.onrender.com" target="_blank" class="text-brandOrange font-bold tracking-widest uppercase ml-1 hover:text-white transition-colors">Apex Web Studio</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal').forEach((el) => {
+                observer.observe(el);
+            });
+
+            const btn = document.getElementById('mobile-btn');
+            const menu = document.getElementById('mobile-menu');
+            
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+            document.querySelectorAll('#mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
